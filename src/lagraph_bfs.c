@@ -22,7 +22,7 @@ int main(int argc, char **argv) {
 
   char *matrix_file = argv[1];
   GrB_Index source = (argc >= 3) ? atoll(argv[2]) : 0;
-  int RUNS_COUNT = (argc >= 4) ? atoi(argv[3]) : 20;
+  int RUNS_COUNT = (argc >= 4) ? atoi(argv[3]) : 1;
 
   LAGraph_Init(NULL);
 
