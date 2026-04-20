@@ -2,9 +2,8 @@
 #include <stdlib.h>
 #include <time.h>
 
-#include <suitesparse/LAGraph.h>
-#include <suitesparse/LAGraphX.h>
-#include <suitesparse/GraphBLAS.h>
+#include <LAGraph.h>
+#include <GraphBLAS.h>
 
 double get_time_seconds() {
     struct timespec ts;
